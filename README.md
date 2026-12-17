@@ -34,6 +34,7 @@ Then visit `http://localhost:8000`.
 ```text
 ├── index.html       # Page shell and script order
 ├── styles.css       # Shared mechanics + Board view styles (mobile-first)
+├── og.png           # Link preview image (1200×630)
 └── js/
     ├── countries.js # 197 sovereign countries + Flag CDN URL helpers
     ├── rng.js       # Date seeding, Mulberry32 PRNG, deterministic daily selection
